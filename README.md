@@ -1,27 +1,30 @@
 # Hi, I'm Luis Diaz 👋
 ### Cloud & Security Engineering | Azure, Identity & Access Management | CompTIA Security+ | Microsoft AZ-900 | Microsoft AZ-104
  
-I'm a cloud and security professional with a B.S. in Cyber Security from Mercy College and an A.S. in Mathematics & Science from SUNY Orange County Community College. I hold CompTIA Security+ and the Microsoft Certified: Azure Administrator Associate (AZ-104), and I build hands-on, documented labs in Azure infrastructure deployment, Microsoft Entra ID administration, and role-based access control using ARM templates, Bicep, Azure CLI, and PowerShell. I also work in virtualized home labs with Windows Server, Active Directory, Linux, networking, Splunk, and Sysmon for security monitoring and incident investigation.
+I'm a cloud and security professional with a B.S. in Cyber Security from Mercy College and an A.S. in Mathematics & Science from SUNY Orange County Community College. I hold CompTIA Security+ and the Microsoft Certified: Azure Administrator Associate (AZ-104), and I build hands-on, documented labs in Azure infrastructure deployment, Microsoft Entra ID administration, and role-based access control using Terraform, ARM templates, Bicep, Azure CLI, and PowerShell. I also work in virtualized home labs with Windows Server, Active Directory, Linux, networking, Splunk, and Sysmon for security monitoring and incident investigation.
  
 Currently applying my technical documentation, access management, and project coordination skills as a Technical Project Manager at A&R Concrete Products while actively pursuing cloud engineering and cybersecurity roles.
  
 ## 👨‍💻 Projects
- 
-Project 1 - [SOC Automation Home Lab](https://github.com/luisrdiaz1594/SOC-Automation-Home-Lab/tree/main)
- 
-Project 2 - [Basic Home Lab](https://github.com/luisrdiaz1594/Basic-Home-Lab)
- 
-Project 3 - [Operation Suspicious File Transfer Investigation](https://github.com/luisrdiaz1594/Operation-Suspicious-File-Transfer-Investigation)
- 
-Project 4 - [Managing Microsoft Entra ID Lab](https://github.com/luisrdiaz1594/Managing-Microsoft-Entra-ID-Lab/tree/main)
- 
-Project 5 - [Manage Subscriptions and RBAC](https://github.com/luisrdiaz1594/Manage-Subscriptions-and-RBAC/tree/main)
- 
-Project 6 - [Manage Azure Resources By Using Azure Resource Manager Template](https://github.com/luisrdiaz1594/Manage-azure-resources-by-using-azure-resource-manager-template/tree/main)
 
-Project 7 - [Implement Virtual Networking](https://github.com/luisrdiaz1594/Implement-Virtual-Networking/tree/main)
+Project 1 - [Azure Hub-and-Spoke Network with Azure Firewall (Terraform)](https://github.com/luisrdiaz1594/azure-hub-spoke-terraform)
+ 
+Project 2 - [SOC Automation Home Lab](https://github.com/luisrdiaz1594/SOC-Automation-Home-Lab/tree/main)
+ 
+Project 3 - [Basic Home Lab](https://github.com/luisrdiaz1594/Basic-Home-Lab)
+ 
+Project 4 - [Operation Suspicious File Transfer Investigation](https://github.com/luisrdiaz1594/Operation-Suspicious-File-Transfer-Investigation)
+ 
+Project 5 - [Managing Microsoft Entra ID Lab](https://github.com/luisrdiaz1594/Managing-Microsoft-Entra-ID-Lab/tree/main)
+ 
+Project 6 - [Manage Subscriptions and RBAC](https://github.com/luisrdiaz1594/Manage-Subscriptions-and-RBAC/tree/main)
+ 
+Project 7 - [Manage Azure Resources By Using Azure Resource Manager Template](https://github.com/luisrdiaz1594/Manage-azure-resources-by-using-azure-resource-manager-template/tree/main)
+
+Project 8 - [Implement Virtual Networking](https://github.com/luisrdiaz1594/Implement-Virtual-Networking/tree/main)
  
 ## 🛠️ Tools & Technologies
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTUuNDgzIDIxLjNIMjRMMTQuMDI1IDQuMDEzbC0zLjAzOCA4LjM0NyA1LjgzNiA2LjkzOEw1LjQ4MyAyMS4zek0xMy4yMyAyLjdMNi4xMDUgOC42NzcgMCAxOS4yNTNoNS41MDV2LjAxNEwxMy4yMyAyLjd6Ii8%2BPC9zdmc%2B)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -31,8 +34,8 @@ Project 7 - [Implement Virtual Networking](https://github.com/luisrdiaz1594/Impl
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
  
 ## 📚 Focus Areas
+- Infrastructure as Code (Terraform, ARM Templates, Bicep, Azure CLI, PowerShell)
 - Microsoft Azure Administration & Cloud Infrastructure
-- Infrastructure as Code (ARM Templates, Bicep, Azure CLI, PowerShell)
 - Identity & Access Management (Microsoft Entra ID, Azure RBAC, Least Privilege)
 - Security Monitoring & Incident Investigation (Splunk, Sysmon, MITRE ATT&CK)
 - Windows Server, Active Directory & Networking
