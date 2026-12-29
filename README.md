@@ -11,20 +11,22 @@ Project 1 - [Azure Hub-and-Spoke Network with Azure Firewall (Terraform)](https:
 
 Project 2 - [Cisco VLANs and Router-on-a-Stick (Packet Tracer)](https://github.com/luisrdiaz1594/cisco-vlan-router-on-a-stick)
 
-Project 3 - [SOC Automation Home Lab](https://github.com/luisrdiaz1594/SOC-Automation-Home-Lab/tree/main)
+Project 3 - [Active Directory Group Policy Lab](https://github.com/luisrdiaz1594/active-directory-group-policy-lab)
 
-Project 4 - [Basic Home Lab](https://github.com/luisrdiaz1594/Basic-Home-Lab)
+Project 4 - [SOC Automation Home Lab](https://github.com/luisrdiaz1594/SOC-Automation-Home-Lab/tree/main)
 
-Project 5 - [Operation Suspicious File Transfer Investigation](https://github.com/luisrdiaz1594/Operation-Suspicious-File-Transfer-Investigation)
+Project 5 - [Basic Home Lab](https://github.com/luisrdiaz1594/Basic-Home-Lab)
 
-Project 6 - [Managing Microsoft Entra ID Lab](https://github.com/luisrdiaz1594/Managing-Microsoft-Entra-ID-Lab/tree/main)
+Project 6 - [Operation Suspicious File Transfer Investigation](https://github.com/luisrdiaz1594/Operation-Suspicious-File-Transfer-Investigation)
 
-Project 7 - [Manage Subscriptions and RBAC](https://github.com/luisrdiaz1594/Manage-Subscriptions-and-RBAC/tree/main)
+Project 7 - [Managing Microsoft Entra ID Lab](https://github.com/luisrdiaz1594/Managing-Microsoft-Entra-ID-Lab/tree/main)
 
-Project 8 - [Manage Azure Resources By Using Azure Resource Manager Template](https://github.com/luisrdiaz1594/Manage-azure-resources-by-using-azure-resource-manager-template/tree/main)
+Project 8 - [Manage Subscriptions and RBAC](https://github.com/luisrdiaz1594/Manage-Subscriptions-and-RBAC/tree/main)
 
-Project 9 - [Implement Virtual Networking](https://github.com/luisrdiaz1594/Implement-Virtual-Networking/tree/main)
- 
+Project 9 - [Manage Azure Resources By Using Azure Resource Manager Template](https://github.com/luisrdiaz1594/Manage-azure-resources-by-using-azure-resource-manager-template/tree/main)
+
+Project 10 - [Implement Virtual Networking](https://github.com/luisrdiaz1594/Implement-Virtual-Networking/tree/main)
+
 ## 🛠️ Tools & Technologies
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTUuNDgzIDIxLjNIMjRMMTQuMDI1IDQuMDEzbC0zLjAzOCA4LjM0NyA1LjgzNiA2LjkzOEw1LjQ4MyAyMS4zek0xMy4yMyAyLjdMNi4xMDUgOC42NzcgMCAxOS4yNTNoNS41MDV2LjAxNEwxMy4yMyAyLjd6Ii8%2BPC9zdmc%2B)
