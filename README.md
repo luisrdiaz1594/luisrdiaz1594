@@ -3,25 +3,27 @@
  
 I'm a cloud and security professional with a B.S. in Cyber Security from Mercy College and an A.S. in Mathematics & Science from SUNY Orange County Community College. I hold CompTIA Security+ and the Microsoft Certified: Azure Administrator Associate (AZ-104), and I build hands-on, documented labs in Azure infrastructure deployment, Microsoft Entra ID administration, and role-based access control using Terraform, ARM templates, Bicep, Azure CLI, and PowerShell. I also work in virtualized home labs with Windows Server, Active Directory, Linux, networking, Splunk, and Sysmon for security monitoring and incident investigation.
  
-Currently applying my technical documentation, access management, and project coordination skills as a Technical Project Manager at A&R Concrete Products while actively pursuing cloud engineering and cybersecurity roles.
- 
+I bring eight years of experience in project coordination, technical documentation, and data analysis from A&R Concrete Products, and I'm actively pursuing IT, networking, cloud, and cybersecurity roles.
+
 ## 👨‍💻 Projects
 
 Project 1 - [Azure Hub-and-Spoke Network with Azure Firewall (Terraform)](https://github.com/luisrdiaz1594/azure-hub-spoke-terraform)
- 
-Project 2 - [SOC Automation Home Lab](https://github.com/luisrdiaz1594/SOC-Automation-Home-Lab/tree/main)
- 
-Project 3 - [Basic Home Lab](https://github.com/luisrdiaz1594/Basic-Home-Lab)
- 
-Project 4 - [Operation Suspicious File Transfer Investigation](https://github.com/luisrdiaz1594/Operation-Suspicious-File-Transfer-Investigation)
- 
-Project 5 - [Managing Microsoft Entra ID Lab](https://github.com/luisrdiaz1594/Managing-Microsoft-Entra-ID-Lab/tree/main)
- 
-Project 6 - [Manage Subscriptions and RBAC](https://github.com/luisrdiaz1594/Manage-Subscriptions-and-RBAC/tree/main)
- 
-Project 7 - [Manage Azure Resources By Using Azure Resource Manager Template](https://github.com/luisrdiaz1594/Manage-azure-resources-by-using-azure-resource-manager-template/tree/main)
 
-Project 8 - [Implement Virtual Networking](https://github.com/luisrdiaz1594/Implement-Virtual-Networking/tree/main)
+Project 2 - [Cisco VLANs and Router-on-a-Stick (Packet Tracer)](https://github.com/luisrdiaz1594/cisco-vlan-router-on-a-stick)
+
+Project 3 - [SOC Automation Home Lab](https://github.com/luisrdiaz1594/SOC-Automation-Home-Lab/tree/main)
+
+Project 4 - [Basic Home Lab](https://github.com/luisrdiaz1594/Basic-Home-Lab)
+
+Project 5 - [Operation Suspicious File Transfer Investigation](https://github.com/luisrdiaz1594/Operation-Suspicious-File-Transfer-Investigation)
+
+Project 6 - [Managing Microsoft Entra ID Lab](https://github.com/luisrdiaz1594/Managing-Microsoft-Entra-ID-Lab/tree/main)
+
+Project 7 - [Manage Subscriptions and RBAC](https://github.com/luisrdiaz1594/Manage-Subscriptions-and-RBAC/tree/main)
+
+Project 8 - [Manage Azure Resources By Using Azure Resource Manager Template](https://github.com/luisrdiaz1594/Manage-azure-resources-by-using-azure-resource-manager-template/tree/main)
+
+Project 9 - [Implement Virtual Networking](https://github.com/luisrdiaz1594/Implement-Virtual-Networking/tree/main)
  
 ## 🛠️ Tools & Technologies
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
