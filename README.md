@@ -38,6 +38,9 @@ Project 11 - [Implement Virtual Networking](https://github.com/luisrdiaz1594/Imp
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik0zIDRsOSA4LTkgOE0xMiAyMGg5Ii8%2BPC9zdmc%2B)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik0yIDNoMjB2N0gyek0yIDE0aDIwdjdIMnpNNSA2LjVoNE01IDE3LjVoNCIvPjwvc3ZnPg%3D%3D)
+![Active Directory](https://img.shields.io/badge/Active_Directory-003A6C?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik05IDJoNnY1SDl6TTIgMTdoNnY1SDJ6TTE2IDE3aDZ2NWgtNnpNMTIgN3Y1TTUgMTd2LTVoMTR2NSIvPjwvc3ZnPg%3D%3D)
  
 ## 📚 Focus Areas
 - Infrastructure as Code (Terraform, ARM Templates, Bicep, Azure CLI, PowerShell)
