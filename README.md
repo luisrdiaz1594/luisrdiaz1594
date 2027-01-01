@@ -9,23 +9,25 @@ I bring eight years of experience in project coordination, technical documentati
 
 Project 1 - [Azure Hub-and-Spoke Network with Azure Firewall (Terraform)](https://github.com/luisrdiaz1594/azure-hub-spoke-terraform)
 
-Project 2 - [Cisco VLANs and Router-on-a-Stick (Packet Tracer)](https://github.com/luisrdiaz1594/cisco-vlan-router-on-a-stick)
+Project 2 - [Active Directory Account Lockout Troubleshooting Lab](https://github.com/luisrdiaz1594/ad-account-lockout-troubleshooting-lab)
 
 Project 3 - [Active Directory Group Policy Lab](https://github.com/luisrdiaz1594/active-directory-group-policy-lab)
 
-Project 4 - [SOC Automation Home Lab](https://github.com/luisrdiaz1594/SOC-Automation-Home-Lab/tree/main)
+Project 4 - [Cisco VLANs and Router-on-a-Stick (Packet Tracer)](https://github.com/luisrdiaz1594/cisco-vlan-router-on-a-stick)
 
-Project 5 - [Basic Home Lab](https://github.com/luisrdiaz1594/Basic-Home-Lab)
+Project 5 - [SOC Automation Home Lab](https://github.com/luisrdiaz1594/SOC-Automation-Home-Lab/tree/main)
 
-Project 6 - [Operation Suspicious File Transfer Investigation](https://github.com/luisrdiaz1594/Operation-Suspicious-File-Transfer-Investigation)
+Project 6 - [Basic Home Lab](https://github.com/luisrdiaz1594/Basic-Home-Lab)
 
-Project 7 - [Managing Microsoft Entra ID Lab](https://github.com/luisrdiaz1594/Managing-Microsoft-Entra-ID-Lab/tree/main)
+Project 7 - [Operation Suspicious File Transfer Investigation](https://github.com/luisrdiaz1594/Operation-Suspicious-File-Transfer-Investigation)
 
-Project 8 - [Manage Subscriptions and RBAC](https://github.com/luisrdiaz1594/Manage-Subscriptions-and-RBAC/tree/main)
+Project 8 - [Managing Microsoft Entra ID Lab](https://github.com/luisrdiaz1594/Managing-Microsoft-Entra-ID-Lab/tree/main)
 
-Project 9 - [Manage Azure Resources By Using Azure Resource Manager Template](https://github.com/luisrdiaz1594/Manage-azure-resources-by-using-azure-resource-manager-template/tree/main)
+Project 9 - [Manage Subscriptions and RBAC](https://github.com/luisrdiaz1594/Manage-Subscriptions-and-RBAC/tree/main)
 
-Project 10 - [Implement Virtual Networking](https://github.com/luisrdiaz1594/Implement-Virtual-Networking/tree/main)
+Project 10 - [Manage Azure Resources By Using Azure Resource Manager Template](https://github.com/luisrdiaz1594/Manage-azure-resources-by-using-azure-resource-manager-template/tree/main)
+
+Project 11 - [Implement Virtual Networking](https://github.com/luisrdiaz1594/Implement-Virtual-Networking/tree/main)
 
 ## 🛠️ Tools & Technologies
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
@@ -44,6 +46,6 @@ Project 10 - [Implement Virtual Networking](https://github.com/luisrdiaz1594/Imp
 - Security Monitoring & Incident Investigation (Splunk, Sysmon, MITRE ATT&CK)
 - Windows Server, Active Directory & Networking
 - Technical Documentation & Cross-Functional Delivery
+
 ## 📬 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-diaz-120685135/)
- 
