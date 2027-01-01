@@ -3,7 +3,7 @@
  
 I'm a cloud and security professional with a B.S. in Cyber Security from Mercy College and an A.S. in Mathematics & Science from SUNY Orange County Community College. I hold CompTIA Security+ and the Microsoft Certified: Azure Administrator Associate (AZ-104), and I build hands-on, documented labs in Azure infrastructure deployment, Microsoft Entra ID administration, and role-based access control using Terraform, ARM templates, Bicep, Azure CLI, and PowerShell. I also work in virtualized home labs with Windows Server, Active Directory, Linux, networking, Splunk, and Sysmon for security monitoring and incident investigation.
  
-I bring eight years of experience in project coordination, technical documentation, and data analysis from A&R Concrete Products, and I'm actively pursuing IT, networking, cloud, and cybersecurity roles.
+I bring nearly nine years of experience in project coordination, technical documentation, and data analysis from A&R Concrete Products, and I'm actively pursuing IT, networking, cloud, and cybersecurity roles.
 
 ## 👨‍💻 Projects
 
